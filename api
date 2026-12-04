@@ -3,7 +3,7 @@
     "id": 1,
     "name": "WorldVPN",
     "apiDomain": "https://wvdapi.com/api/checkAuthApp",
-    "isFreeTrialEnabled": true,
+    "isFreeTrialEnabled": false,
     "inAppUpgrade": {
       "enabled": false,
       "mode": "in_app",
