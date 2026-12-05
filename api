@@ -3,9 +3,9 @@
     "id": 1,
     "name": "WorldVPN",
     "apiDomain": "https://wvdapi.com/api/checkAuthApp",
-    "isFreeTrialEnabled": true,
+    "isFreeTrialEnabled": false,
     "inAppUpgrade": {
-      "enabled": true,
+      "enabled": false,
       "mode": "in_app",
       "fallbackUrl": "https://worldvpn.net/android-upgrade"
     }
